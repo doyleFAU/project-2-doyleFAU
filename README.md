@@ -12,6 +12,10 @@ A modern iOS application built with Swift that parses and displays Instagram dat
 
 ## ✨ Key Features
 
+- **This app allows tou to sign im and sign up with a username, email and password
+- **Another feature is that it allows the user to create a post by choosing an image and text to go with it
+- **After that, you can then see your own post along with other users posts
+
 ### 📊 Data Parsing & Analysis
 - **Instagram Data Import**: Parse Instagram data exports and JSON files
 - **Content Analysis**: Analyze posts, stories, and media content
